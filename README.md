@@ -12,6 +12,8 @@
 1. 저장소 clone
 2. 의존성 설치: pip install -r requirements.txt
 3. 세 실험의 학습 실행 및 결과 출력
-   - python experiment.py
-   - 또는 환경에 따라
-   - py experiment.py
+   - python experiment_01.py
+   - (환경에 따라: py experiment_01.py)
+4. 4장 조건 변경 실험의 학습 실행 및 결과 출력
+   - python experiment_02.py
+   - (환경에 따라: py experiment_02.py)

@@ -177,7 +177,7 @@ print(f"총 갱신 횟수: {steps_B}")
 print(f"정답 수 / {total_B}: {correct_B} / {total_B}")
 print(f"정확도: {acc_B * 100:.2f}%\n")
 
-print("[실험 ]")
+print("[실험 C]")
 print(f"첫 32장 후 A와의 최대 차이: {diff_AC:.6e}")
 print(f"총 갱신 횟수: {steps_C}")
 print(f"정답 수 / {total_C}: {correct_C} / {total_C}")
